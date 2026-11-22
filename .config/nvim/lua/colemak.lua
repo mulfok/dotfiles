@@ -2,14 +2,14 @@ local colemak = {}
 
 local mappings = {
     -- Up/down/left/right
+    { modes = { "n", "o", "x" }, lhs = "u", rhs = "gk", desc = "Up (k)" },
+    { modes = { "n", "o", "x" }, lhs = "e", rhs = "gj", desc = "Down (j)" },
     { modes = { "n", "o", "x" }, lhs = "n", rhs = "h", desc = "Left (h)" },
-    { modes = { "n", "o", "x" }, lhs = "u", rhs = "k", desc = "Up (k)" },
-    { modes = { "n", "o", "x" }, lhs = "e", rhs = "j", desc = "Down (j)" },
     { modes = { "n", "o", "x" }, lhs = "i", rhs = "l", desc = "Right (l)" },
 
     -- Beginning/end of line
-    { modes = { "n", "o", "x" }, lhs = "L", rhs = "^", desc = "First non-blank character" },
-    { modes = { "n", "o", "x" }, lhs = "Y", rhs = "$", desc = "End of line" },
+    { modes = { "n", "o", "x" }, lhs = "L", rhs = "g^", desc = "First non-blank character" },
+    { modes = { "n", "o", "x" }, lhs = "Y", rhs = "g$", desc = "End of line" },
 
     -- Scroll up and down
     { modes = { "n", "x" }, lhs = "j", rhs = "<C-y>", desc = "Up 1 lines" },

@@ -9,11 +9,17 @@ end
 
 require("nvim-tree").setup({
 	on_attach = on_attach,
-	view = { width = 48 },
+	view = {
+		width = 48,
+		number = false,
+		relativenumber = false,
+		signcolumn = "no",
+	},
 	filters = {
-		dotfiles = false
+		dotfiles = false,
+		custom = { "\\.pdf$" },
 	},
 })
 
-vim.keymap.set("n", "<leader>E", "<cmd>NvimTreeToggle<cr>",   { desc = "Toggle file tree" })
+-- vim.keymap.set("n", "<leader>E", "<cmd>NvimTreeToggle<cr>",   { desc = "Toggle file tree" })
 vim.keymap.set("n", "<leader>e", "<cmd>NvimTreeFindFile<cr>", { desc = "Reveal current file in tree" })

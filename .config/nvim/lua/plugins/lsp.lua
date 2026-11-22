@@ -5,8 +5,12 @@ vim.lsp.config("tinymist", {
 	},
 })
 
--- Start tinymist whenever a Typst file is opened
-vim.lsp.enable("tinymist")
+vim.lsp.enable({
+	"tinymist",
+	"gdscript",
+	"html",
+	"cssls",
+})
 
 -- Autocompletion popup
 vim.opt.completeopt = { "menu", "menuone", "noselect", "popup" }
