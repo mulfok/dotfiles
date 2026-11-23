@@ -23,7 +23,9 @@ vim.pack.add({
 
 	{ src = "https://github.com/neovim/nvim-lspconfig" },
 
-	{ src = "https://github.com/phha/zenburn.nvim" },
+	{ src = "https://github.com/rktjmp/lush.nvim" },
+	-- { src = "https://github.com/phha/zenburn.nvim" },
+	{ src = "https://github.com/zenbones-theme/zenbones.nvim" },
 })
 
 -- require("plugins.nvim-tree")
@@ -38,6 +40,11 @@ require("plugins.simple")
 require("plugins.lsp")
 
 -- theme
-require("zenburn").setup()
-vim.cmd.colorscheme("retrobox")
+-- require("zenburn").setup()
+-- require("zenbones").setup()
+
+vim.cmd.colorscheme("zenburned")
+vim.opt.background = "dark"
+
 MiniMisc.setup_termbg_sync()
+

@@ -43,3 +43,10 @@ vim.api.nvim_create_autocmd("Filetype", {
 		vim.opt_local.expandtab = not _realTab
 	end,
 })
+
+vim.api.nvim_create_autocmd({ "CursorMoved", "CursorMovedI" }, {
+	callback = function()
+		pcall(vim.api.nvim__redraw, { win = vim.api.nvim_get_current_win(), statuscolumn = true })
+	end,
+})
+

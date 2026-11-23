@@ -1,6 +1,8 @@
 -- line numbers
 vim.opt.relativenumber = true
 vim.opt.number = true
+vim.opt.statuscolumn = "%!v:lua.require'config.statuscolumn'.get()"
+--[[ here in case above ever goes wrong
 vim.opt.statuscolumn = table.concat({
 	"%s",                                                  -- signs (git, diagnostics, etc.)
 	"%=",                                                  -- push the numbers to the right
@@ -9,6 +11,7 @@ vim.opt.statuscolumn = table.concat({
 	"%3{v:virtnum == 0 ? v:relnum : ''}",                  -- relative number
 	" ",
 })
+]]
 
 vim.opt.conceallevel = 2
 vim.opt.tabstop = 4
