@@ -27,9 +27,9 @@ local mappings = {
 
     -- End of word left/right
     { modes = { "n", "o", "x" }, lhs = "N", rhs = "ge", desc = "End of word back" },
-    { modes = { "n", "o", "x" }, lhs = "<M-n>", rhs = "gE", desc = "End of WORD back" },
+    { modes = { "n", "o", "x" }, lhs = "<c-n>", rhs = "gE", desc = "End of WORD back" },
     { modes = { "n", "o", "x" }, lhs = "I", rhs = "e", desc = "End of word forward" },
-    { modes = { "n", "o", "x" }, lhs = "<M-i>", rhs = "E", desc = "End of WORD forward" },
+    { modes = { "n", "o", "x" }, lhs = "<c-i>", rhs = "E", desc = "End of WORD forward" },
 
     -- Text objects
     -- diw is drw. daw is now dtw.
@@ -86,7 +86,7 @@ local mappings = {
     { modes = { "n" }, lhs = "dt", rhs = "dp", desc = "diffput (t for 'transfer')" },
 
     -- Macros (replay the macro recorded by qq)
-    { modes = { "n" }, lhs = "Q", rhs = "@q", desc = "replay the 'q' macro" },
+    -- { modes = { "n" }, lhs = "Q", rhs = "@q", desc = "replay the 'q' macro" },
 
     -- Cursor to bottom of screen
     -- H and M haven't been remapped, only L needs to be mapped
@@ -96,7 +96,7 @@ local mappings = {
     -- Misc overridden keys must be prefixed with g
     { modes = { "n", "x" }, lhs = "gX", rhs = "X" },
     { modes = { "n", "x" }, lhs = "gU", rhs = "U" },
-    { modes = { "n", "x" }, lhs = "gQ", rhs = "Q" },
+    -- { modes = { "n", "x" }, lhs = "gQ", rhs = "Q" },
     { modes = { "n", "x" }, lhs = "gK", rhs = "K" },
     -- extra alias
     { modes = { "n" }, lhs = "gh", rhs = "K" },

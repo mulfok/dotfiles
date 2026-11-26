@@ -24,6 +24,8 @@ alias kittyconfig="$EDITOR ~/.config/kitty/kitty.conf"
 
 alias desktopfolder="cd ~/.local/share/applications"
 alias dotfiles="cd ~/dotfiles"
+alias naga="cd /win/Naga"
+alias manuscript="cd /win/Documents/Naga/Story/manuscript"
 
 alias superbmd="wine /home/mulfok/Apps/SuperBMD-1.3.11-PlayerModels/SuperBMD.exe"
 alias wwmodelpack="WINEDEBUG=-all wine /home/mulfok/Apps/WW_Model_Helpers_2.4.1_64bit/pack_models.exe"
@@ -31,6 +33,8 @@ alias wwmodelunpack="WINEDEBUG=-all wine /home/mulfok/Apps/WW_Model_Helpers_2.4.
 
 alias refreshenv="zsh;exit"
 alias rng="source ranger"
+
+alias cermin="/home/mulfok/cermin"
 
 # appearance
 fastfetch

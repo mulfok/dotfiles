@@ -10,8 +10,7 @@
     },
     "mini.nvim": {
       "rev": "1345d191bb3da9c7b0e977f4387c5761f9bff68d",
-      "src": "https://github.com/nvim-mini/mini.nvim",
-      "version": "'stable'"
+      "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "neotab.nvim": {
       "rev": "e99d3e28c5a2066d2d368dfe4ef3827c8d75d337",
@@ -28,6 +27,10 @@
     "nvim-lspconfig": {
       "rev": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
       "src": "https://github.com/neovim/nvim-lspconfig"
+    },
+    "obsidian.nvim": {
+      "rev": "7b00dc1fbcd339ea3b0ed796f55ecb8b37484e0b",
+      "src": "https://github.com/obsidian-nvim/obsidian.nvim"
     },
     "triptych.nvim": {
       "rev": "295df974d86074cce3a8c12414a5d453c38491f7",

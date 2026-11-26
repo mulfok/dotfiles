@@ -1,7 +1,7 @@
 vim.lsp.config("tinymist", {
 	settings = {
 		formatterMode = "typstyle",  -- formatter for Typst files
-		exportPdf = "onSave",        -- onSave or onType
+		exportPdf = "never",        -- onSave or onType
 	},
 })
 
@@ -23,3 +23,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 		end
 	end,
 })
+
+-- Highlighting
+vim.api.nvim_set_hl(0, "@lsp.mod.strong.typst", { bold = true })
+vim.api.nvim_set_hl(0, "@lsp.mod.emph.typst", { italic = true })

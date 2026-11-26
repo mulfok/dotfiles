@@ -10,3 +10,7 @@ require("obsidian").setup {
 		name = "fzf-lua",
 	},
 }
+
+vim.keymap.set("n", "<leader>os", "<cmd>Obsidian search<CR>")
+vim.keymap.set("n", "<leader>of", "<cmd>Obsidian quick_switch<CR>")
+vim.keymap.set("n", "<leader>oo", "<cmd>Obsidian open<CR>")

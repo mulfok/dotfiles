@@ -11,3 +11,12 @@ vim.keymap.set("n", "<M-i>", ":bnext<CR>")
 
 -- view errors
 vim.keymap.set("n", "<leader>p", "<cmd>lua vim.diagnostic.open_float()<CR>")
+
+--[[ surround word with character
+vim.keymap.set("n", "<leader>s", function()
+	local char = vim.fn.getcharstr()
+	if char == "\27" then return end
+
+	vim.notify("you pressed " .. char)
+end)
+]]

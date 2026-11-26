@@ -12,39 +12,39 @@ require("config.autocmds")
 
 -- plugins and packs
 vim.pack.add({
+	-- packs
+	{ src = "https://github.com/nvim-mini/mini.nvim" },
+	-- { src = "https://github.com/folke/snacks.nvim" },
+
 	-- plugins
 	{ src = "https://github.com/ibhagwan/fzf-lua" },
 	{ src = "https://github.com/shortcuts/no-neck-pain.nvim" },
 	{ src = "https://github.com/catgoose/nvim-colorizer.lua" },
-	{ src = "https://github.com/nvim-mini/mini.nvim", version = "stable" },
 	{ src = "https://github.com/kawre/neotab.nvim" },
-	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
 	{ src = "https://github.com/simonmclean/triptych.nvim" },
+	{ src = "https://github.com/obsidian-nvim/obsidian.nvim" },
 
 	{ src = "https://github.com/neovim/nvim-lspconfig" },
+	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
 
 	{ src = "https://github.com/rktjmp/lush.nvim" },
-	-- { src = "https://github.com/phha/zenburn.nvim" },
 	{ src = "https://github.com/zenbones-theme/zenbones.nvim" },
 })
 
--- require("plugins.nvim-tree")
 require("plugins.fzf")
 require("plugins.no-neck-pain")
 require("plugins.neotab")
 require("plugins.colorizer")
 require("plugins.triptych")
+require("plugins.obsidian")
 
 require("plugins.simple")
 
-require("plugins.lsp")
-
 -- theme
--- require("zenburn").setup()
--- require("zenbones").setup()
-
-vim.cmd.colorscheme("zenburned")
+vim.cmd.colorscheme("minispring")
 vim.opt.background = "dark"
 
 MiniMisc.setup_termbg_sync()
+
+require("plugins.lsp") -- needs to go after colorschemes
 
