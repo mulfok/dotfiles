@@ -13,16 +13,6 @@ vim.api.nvim_create_autocmd("FileType", {
 		
 		vim.opt_local.spell = true
 		vim.opt_local.spelllang = "en_gb"
-		
-		--[[ move by screen line instead of true line
-		-- currently doesn't do anything, as I bind these in colemak.lua
-		local opts = { buffer = true }
-		vim.keymap.set({ "n", "x" }, "e", "gj", opts)
-		vim.keymap.set({ "n", "x" }, "u", "gk", opts)
-
-		vim.keymap.set({ "n", "x" }, "L", "g^", opts)
-		vim.keymap.set({ "n", "x" }, "Y", "g$", opts)
-		]]
 
 		-- auto punctuation while in insert mode
 		vim.keymap.set("i", "<<", "«", { buffer = true })

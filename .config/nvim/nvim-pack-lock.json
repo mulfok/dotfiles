@@ -32,6 +32,14 @@
       "rev": "7b00dc1fbcd339ea3b0ed796f55ecb8b37484e0b",
       "src": "https://github.com/obsidian-nvim/obsidian.nvim"
     },
+    "olive-crt.nvim": {
+      "rev": "eaf42899fb2970bb5857bb7fa617fcaa96365e20",
+      "src": "https://github.com/vimcolorschemes/olive-crt.nvim"
+    },
+    "themery.nvim": {
+      "rev": "bfa58f4b279d21cb515b28023e1b68ec908584b2",
+      "src": "https://github.com/zaldih/themery.nvim"
+    },
     "triptych.nvim": {
       "rev": "295df974d86074cce3a8c12414a5d453c38491f7",
       "src": "https://github.com/simonmclean/triptych.nvim"
@@ -47,6 +55,10 @@
     "zenburn.nvim": {
       "rev": "f5ee12b30119499c7fa7f95719cd7c5aab9f9f29",
       "src": "https://github.com/phha/zenburn.nvim"
+    },
+    "zimablue.nvim": {
+      "rev": "e79756ba0b05d898f93f485b3e17cdc040df7e93",
+      "src": "https://github.com/tan-wei/zimablue.nvim"
     }
   }
 }
