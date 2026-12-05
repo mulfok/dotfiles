@@ -24,7 +24,8 @@ function gutter_format.get()
 	local format_string = table.concat({
 		"%s",
 		"%=",
-		"%#" .. hl .. "#", -- highlight color
+		-- "%#" .. hl .. "#", -- highlight color
+		-- "%C ", -- for fold indentation guides.
 		string.format("%2s", abs), -- absolute number
 		string.format("%3s", rel) .. " ", -- relative screen number
 	})

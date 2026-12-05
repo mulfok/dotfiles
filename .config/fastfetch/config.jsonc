@@ -1,71 +1,83 @@
 {
-  "display": {
-    "color": {
-      "keys": "#ffffff"
-    },
-    "key": {
-      "width": 14
-    },
-    "separator": "  "
-  },
-  "logo": {
-    "color": {
-      "1": "#ffffff"
-    },
-    "padding": {
-      "left": 2,
-      "top": 2
-    },
-    "source": "~/.config/fastfetch/logo.png",
-  },
-  "modules": [
-    {
-      "color": {
-        "at": "#666666",
-        "host": "#ff8a8a",
-        "user": "#ff8a8a"
-      },
-      "type": "title"
-    },
-    "break",
-    {
-      "format": "{pretty-name}",
-      "key": " █ OS",
-      "keyColor": "#71b7ff",
-      "type": "os"
-    },
-    {
-      "key": " █ Kernel",
-      "keyColor": "#d2a8ff",
-      "type": "kernel"
-    },
-    {
-      "format": "{pretty-name}",
-      "key": " █ WM",
-      "keyColor": "#ff8a8a",
-      "type": "wm"
-    },
-    {
-      "key": " █ Disc",
-      "keyColor": "#8ddb8c",
-      "type": "disk"
-    },
-    {
-      "format": "{used} / {total}",
-      "key": " █ Memory",
-      "keyColor": "#71b7ff",
-      "type": "memory"
-    },
-    {
-      "key": " █ Uptime",
-      "keyColor": "#d2b45f",
-      "type": "uptime"
-    },
-    {
-      "format": "{pretty-name}",
-      "key": " █ Color",
-      "symbol": "circle",
-      "type": "colors"
-    }
-  ]
+	"display": {
+		"color": {
+			"keys": "#ffffff"
+		},
+		"key": {
+			"width": 14
+		},
+		"separator": "  "
+	},
+	"logo": {
+		"color": {
+			"1": "#ffffff"
+		},
+		"padding": {
+			"top": 1,
+			"bottom": 0,
+			"left": 1,
+			"right": 2
+		},
+		"source": "~/.config/fastfetch/logo0.5x.ans",
+	},
+	"modules": [
+		{
+			"color": {
+				"at": "#666666",
+				"host": "#ff8a8a",
+				"user": "#ff8a8a"
+			},
+			"type": "title"
+		},
+		// "break",
+		{
+			"format": "{pretty-name}",
+			"key": "█ OS",
+			"keyColor": "#F94144",
+			"type": "os"
+		},
+		{
+			"key": "█ Kernel",
+			"keyColor": "#F3722C",
+			"type": "kernel"
+		},
+		// {
+		// 	"format": "{pretty-name}",
+		// 	"key": "█ WM",
+		// 	"keyColor": "#ff8a8a",
+		// 	"type": "wm"
+		// },
+		{
+			"key": "█ CPU",
+			"keyColor": "#F8961E",
+			"type": "cpu"
+		},
+		{
+			"key": "█ GPU",
+			"keyColor": "#90BE6D",
+			"type": "gpu"
+		},
+		{
+			"format": "{used} / {total}",
+			"key": "█ Memory",
+			"keyColor": "#43AA8B",
+			"type": "memory"
+		},
+		{
+			"key": "█ Disc",
+			"keyColor": "#577590",
+			"type": "disk"
+		},
+		{
+			"key": "█ Uptime",
+			"keyColor": "#C874D9",
+			"type": "uptime"
+		},
+		// {
+		// 	"format": "{pretty-name}",
+		// 	// "key": "█ Colours",
+		// 	"symbol": "block",
+		// 	"type": "colors"
+		// }
+	]
 }

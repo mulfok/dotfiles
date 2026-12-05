@@ -10,6 +10,7 @@ vim.lsp.enable({
 	"gdscript",
 	"html",
 	"cssls",
+	"lua",
 })
 
 -- Autocompletion popup
@@ -23,6 +24,13 @@ vim.api.nvim_create_autocmd("LspAttach", {
 		end
 	end,
 })
+
+-- LSP Folding
+if client and client:supports_method("textDocument/foldingRange") then
+	local win = vim.api.nvim_get_current_win()
+	vim.wo[win][0].foldmethod = "expr"
+	vim.wo[win][0].foldexpr = "v:lua.vim.lsp.foldexpr()"
+end
 
 -- Highlighting
 vim.api.nvim_set_hl(0, "@lsp.mod.strong.typst", { bold = true })

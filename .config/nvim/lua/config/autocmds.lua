@@ -1,4 +1,4 @@
--- set preferences for text writing on certain file types
+-- set preferences for prose text
 local _textFormats = {
 	"markdown",
 	"typst",
@@ -14,9 +14,16 @@ vim.api.nvim_create_autocmd("FileType", {
 		vim.opt_local.spell = true
 		vim.opt_local.spelllang = "en_gb"
 
+		vim.opt_local.conceallevel = 2
+		
 		-- auto punctuation while in insert mode
 		vim.keymap.set("i", "<<", "«", { buffer = true })
 		vim.keymap.set("i", ">>", "»", { buffer = true })
+
+		-- autosave in prose formats (generally has a preview window)
+		vim.api.nvim_create_autocmd({ "InsertLeave", "TextChanged" }, {
+			command = "silent! update",
+		}) 
 	end,
 })
 
@@ -24,8 +31,9 @@ vim.api.nvim_create_autocmd("FileType", {
 local _tabstop = 4
 local _realTab = true
 local _indent = {
-	"html",
 	"css",
+	"html",
+	"markdown",
 	"scss",
 	"typst",
 }

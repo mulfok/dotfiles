@@ -3,7 +3,7 @@ require("obsidian").setup {
 	workspaces = {
 		{
 			name = "naga",
-			path = "/win/Documents/Naga",
+			path = "/win/Naga",
 		},
 	},
 	picker = {

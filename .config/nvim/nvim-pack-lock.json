@@ -4,6 +4,14 @@
       "rev": "22f0bbd3140a8a3b34fec75e5a640513ca6d4ce3",
       "src": "https://github.com/ibhagwan/fzf-lua"
     },
+    "leap.nvim": {
+      "rev": "2f71549c519d8c047b3e3fd3c42261a6981998bc",
+      "src": "https://codeberg.org/andyg/leap.nvim"
+    },
+    "lualine.nvim": {
+      "rev": "221ce6b2d999187044529f49da6554a92f740a96",
+      "src": "https://github.com/nvim-lualine/lualine.nvim"
+    },
     "lush.nvim": {
       "rev": "9c60ec2279d62487d942ce095e49006af28eed6e",
       "src": "https://github.com/rktjmp/lush.nvim"
@@ -15,6 +23,10 @@
     "neotab.nvim": {
       "rev": "e99d3e28c5a2066d2d368dfe4ef3827c8d75d337",
       "src": "https://github.com/kawre/neotab.nvim"
+    },
+    "nightfox.nvim": {
+      "rev": "4dacd3f0185a2227bdf3b6c0975a8f0bf87cac9a",
+      "src": "https://github.com/edeneast/nightfox.nvim"
     },
     "no-neck-pain.nvim": {
       "rev": "83ed5249cfdfc5790ab2c05f96038eeca7dd9451",
@@ -32,13 +44,9 @@
       "rev": "7b00dc1fbcd339ea3b0ed796f55ecb8b37484e0b",
       "src": "https://github.com/obsidian-nvim/obsidian.nvim"
     },
-    "olive-crt.nvim": {
-      "rev": "eaf42899fb2970bb5857bb7fa617fcaa96365e20",
-      "src": "https://github.com/vimcolorschemes/olive-crt.nvim"
-    },
-    "themery.nvim": {
-      "rev": "bfa58f4b279d21cb515b28023e1b68ec908584b2",
-      "src": "https://github.com/zaldih/themery.nvim"
+    "snacks.nvim": {
+      "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
+      "src": "https://github.com/folke/snacks.nvim"
     },
     "triptych.nvim": {
       "rev": "295df974d86074cce3a8c12414a5d453c38491f7",
@@ -48,13 +56,13 @@
       "rev": "b231e0e318378782b210ab57aaf7d81d3b0eea12",
       "src": "https://github.com/chomosuke/typst-preview.nvim"
     },
+    "which-key.nvim": {
+      "rev": "3aab2147e74890957785941f0c1ad87d0a44c15a",
+      "src": "https://github.com/folke/which-key.nvim"
+    },
     "zenbones.nvim": {
       "rev": "8304d8df9b823ff11e103afa62f38c39f534abe6",
       "src": "https://github.com/zenbones-theme/zenbones.nvim"
-    },
-    "zenburn.nvim": {
-      "rev": "f5ee12b30119499c7fa7f95719cd7c5aab9f9f29",
-      "src": "https://github.com/phha/zenburn.nvim"
     },
     "zimablue.nvim": {
       "rev": "e79756ba0b05d898f93f485b3e17cdc040df7e93",

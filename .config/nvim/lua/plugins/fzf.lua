@@ -1,5 +1,14 @@
-local fzf = require("fzf-lua")
+local fzf = require('fzf-lua')
 
-vim.keymap.set("n", "<leader>ff", fzf.files,     { desc = "fzf: files" })
-vim.keymap.set("n", "<leader>fg", fzf.live_grep, { desc = "fzf: search text" })
-vim.keymap.set("n", "<leader>fb", fzf.buffers,   { desc = "fzf: buffers" })
+fzf.setup {
+	winopts = {
+		border = "none",
+		preview = {
+			border = "border-top",
+		},
+	},
+}
+
+vim.keymap.set("n", "<leader>ff", fzf.files,     { desc = "Search files" })
+vim.keymap.set("n", "<leader>fg", fzf.live_grep, { desc = "Search text" })
+vim.keymap.set("n", "<leader>fb", fzf.buffers,   { desc = "Search buffers" })
