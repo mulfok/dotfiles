@@ -18,6 +18,19 @@ dialect = "British"
 # [[language]]
 # indent = { tab-width = 4, unit = "    "}
 
+[language-server.mdpls]
+command = "mdpls"
+config = { markdown.preview.auto = false, markdown.preview.browser = "librewolf" }
+
+[language-server.tinymist]
+command = "tinymist"
+config.preview.background.enabled = true
+config.preview.background.args = [
+    "--data-plane-host=127.0.0.1:0",
+    "--invert-colors=never",
+    "--open"
+]
+
 [[language]]
 name = "typst"
 language-servers = ["tinymist", "codebook"]
@@ -25,7 +38,7 @@ indent = { tab-width = 4, unit = "    "}
 
 [[language]]
 name = "markdown"
-language-servers = ["markdown-oxide", "codebook"]
+language-servers = ["markdown-oxide", "mdpls", "codebook"]
 indent = { tab-width = 4, unit = "    "}
 
 [[language]]
@@ -42,4 +55,8 @@ indent = { tab-width = 4, unit = "    "}
 
 [[language]]
 name = "lua"
+indent = { tab-width = 4, unit = "    "}
+
+[[language]]
+name = "toml"
 indent = { tab-width = 4, unit = "    "}

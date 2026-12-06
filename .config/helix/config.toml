@@ -112,6 +112,9 @@ w = ":update"
 q = ":buffer-close"
 Q = ":q"
 
+[keys.normal.space.l]
+o = ":lsp-workspace-command 'Open Preview'"
+
 [keys.insert]
 C-backspace = "delete_word_backward"
 S-tab = "move_parent_node_start"
