@@ -25,6 +25,7 @@ vim.pack.add({
 	{ src = "https://github.com/shortcuts/no-neck-pain.nvim" },
 	{ src = "https://github.com/simonmclean/triptych.nvim" },
 	{ src = "https://github.com/nvim-lualine/lualine.nvim" },
+	{ src = "https://github.com/sphamba/smear-cursor.nvim" },
 
 	{ src = "https://github.com/neovim/nvim-lspconfig" },
 	{ src = "https://github.com/chomosuke/typst-preview.nvim" },
@@ -61,7 +62,7 @@ require("nightfox").setup({
 
 MiniMisc.setup_termbg_sync()
 vim.opt.background = "dark"
-vim.cmd.colorscheme("carbonfox")
+vim.cmd.colorscheme("minispring")
 
 require("plugins.lsp") -- needs to go after colorschemes
 

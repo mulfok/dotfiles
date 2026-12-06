@@ -17,13 +17,14 @@ export PATH=$PATH:$HOME/.dotnet/tools/
 export RANGER_LOAD_DEFAULT_RC=false
 
 plugins=(git)
-EDITOR=nvim
+EDITOR=helix
 
 source $ZSH/oh-my-zsh.sh
 
 # common configs
 alias zshrc="$EDITOR ~/.zshrc"
 alias kittyconfig="$EDITOR ~/.config/kitty/kitty.conf"
+alias alacrittyconfig="$EDITOR ~/.config/alacritty/alacritty.toml"
 
 # directories
 alias desktopfolder="cd ~/.local/share/applications"
@@ -40,6 +41,7 @@ alias refreshenv="zsh;exit"
 alias rng="source ranger"
 
 alias cermin="/home/mulfok/cermin"
+alias hx="helix"
 
 # keybinds
 bindkey '^H' backward-kill-word

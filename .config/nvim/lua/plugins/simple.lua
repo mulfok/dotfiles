@@ -2,14 +2,7 @@ require("mini.comment").setup()
 require("mini.icons").setup()
 require("mini.misc").setup()
 require("mini.pairs").setup()
--- require("mini.statusline").setup({ show_icons = false })
 require("mini.tabline").setup({ show_icons = false })
-
-require("snacks").setup({
-	image = {
-		enabled = true,
-	},
-})
 
 require("typst-preview").setup()
 require("which-key").setup({
@@ -19,3 +12,16 @@ require("which-key").setup({
 		border = "none"
 	},
 })
+
+require("smear_cursor").setup({
+	time_interval = 10,
+
+	stiffness = 0.8,                      -- 0.6      [0, 1]
+    trailing_stiffness = 0.6,             -- 0.45     [0, 1]
+    stiffness_insert_mode = 0.7,          -- 0.5      [0, 1]
+    trailing_stiffness_insert_mode = 0.7, -- 0.5      [0, 1]
+    damping = 0.95,                       -- 0.85     [0, 1]
+    damping_insert_mode = 0.95,           -- 0.9      [0, 1]
+    distance_stop_animating = 0.5,        -- 0.1      > 0
+})
+

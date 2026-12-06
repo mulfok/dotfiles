@@ -1,0 +1,45 @@
+[language-server.codebook]
+command = "codebook-lsp"
+args = ["serve"]
+
+[language-server.harper-ls]
+command = "harper-ls"
+args = ["--stdio"]
+diagnosticSeverity = "hint"
+isolateEnglish = false
+dialect = "British"
+
+# userDictPath = ""
+# workspaceDictPath = ""
+# fileDictPath = ""
+# ignoredLintsPath = ""
+# excludePatterns = []
+
+# [[language]]
+# indent = { tab-width = 4, unit = "    "}
+
+[[language]]
+name = "typst"
+language-servers = ["tinymist", "codebook"]
+indent = { tab-width = 4, unit = "    "}
+
+[[language]]
+name = "markdown"
+language-servers = ["markdown-oxide", "codebook"]
+indent = { tab-width = 4, unit = "    "}
+
+[[language]]
+name = "gdscript"
+indent = { tab-width = 4, unit = "    "}
+
+[[language]]
+name = "css"
+indent = { tab-width = 4, unit = "    "}
+
+[[language]]
+name = "scss"
+indent = { tab-width = 4, unit = "    "}
+
+[[language]]
+name = "lua"
+indent = { tab-width = 4, unit = "    "}

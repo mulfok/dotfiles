@@ -2,9 +2,16 @@ local function directory()
 	return vim.fn.getcwd()
 end
 
+local function caret_position()
+	local row = vim.fn.line(".")
+	local col = vim.fn.col(".")
+
+	return row .. ":" .. col
+end
+
 require("lualine").setup({
 	options = {
-		icons_enabled = false,
+		icons_enabled = true,
 		theme = "auto",
 	},
 	sections = {
@@ -13,6 +20,7 @@ require("lualine").setup({
 		lualine_c = {directory},
 		lualine_x = {},
 		lualine_y = {'filetype'},
-		lualine_z = {'progress', 'location'}
+		lualine_z = {'progress', caret_position}
+		-- lualine_z = {'progress', 'location'}
 	},
 })

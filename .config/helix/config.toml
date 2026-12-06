@@ -1,0 +1,157 @@
+# theme = "meliora"
+# theme = "term_base16"
+theme = "hex_poison"
+
+[editor]
+mouse = false
+line-number = "relative"
+bufferline = "multiple"
+
+cursorline = true
+cursorcolumn = true
+
+end-of-line-diagnostics = "hint"
+
+[editor.inline-diagnostics]
+cursor-line = "warning"
+other-lines = "error"
+
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
+
+[editor.file-picker]
+hidden = false
+
+[editor.soft-wrap]
+enable = true
+wrap-indicator = ""
+
+[editor.gutters]
+layout = ["diff", "diagnostics", "line-numbers", "spacer"]
+
+[editor.gutters.line-numbers]
+min-width = 1
+
+[editor.statusline]
+left = [
+	"mode",
+	"separator",
+	"diagnostics",
+	"file-absolute-path",
+]
+
+center = [
+]
+
+right = [
+	"file-type",
+	"separator",
+	"spacer",
+	"position-percentage",
+	"spacer",
+	"position",
+]
+
+separator = "│"
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+diagnostics = ["warning", "error"]
+workspace-diagnostics = ["warning", "error"]
+
+# COLEMAK 
+[keys.normal]
+u = "move_visual_line_up"
+e = "move_visual_line_down"
+n = "move_char_left"
+i = "move_char_right"
+N = "move_prev_long_word_start"
+I = "move_next_long_word_start"
+
+l = "move_prev_word_start"
+y = "move_next_word_end"
+L = "goto_line_start"
+Y = "goto_line_end"
+
+a = "select_mode"
+s = "insert_mode"
+t = "append_mode"
+S = "insert_at_line_start"
+T = "insert_at_line_end"
+
+z = "undo"
+Z = "redo"
+
+c = "yank"
+v = "paste_after"
+V = "paste_before"
+
+w = "change_selection"
+A-w = "change_selection_noyank"
+
+U = "scroll_up"
+E = "scroll_down"
+C-u = "half_page_up"
+C-e = "half_page_down"
+
+A-n = ":buffer-previous"
+A-i = ":buffer-next"
+
+tab = "move_parent_node_end"
+S-tab = "move_parent_node_start"
+
+[keys.normal.b]
+t = "align_view_top"
+c = "align_view_center"
+b = "align_view_bottom"
+
+[keys.normal.space]
+w = ":update"
+q = ":buffer-close"
+Q = ":q"
+
+[keys.insert]
+C-backspace = "delete_word_backward"
+S-tab = "move_parent_node_start"
+
+[keys.select]
+u = "extend_visual_line_up"
+e = "extend_visual_line_down"
+n = "extend_char_left"
+i = "extend_char_right"
+N = "extend_prev_long_word_start"
+I = "extend_next_long_word_start"
+
+l = "extend_prev_word_start"
+y = "extend_next_word_end"
+L = "extend_to_line_start"
+Y = "extend_to_line_end"
+
+tab = "move_parent_node_end"
+S-tab = "move_parent_node_start"
+
+a = "normal_mode"
+s = "insert_mode"
+t = "append_mode"
+S = "insert_at_line_start"
+T = "insert_at_line_end"
+
+z = "undo"
+Z = "redo"
+
+c = "yank"
+v = "paste_after"
+V = "paste_before"
+
+w = "change_selection"
+A-w = "change_selection_noyank"
+
+U = "scroll_up"
+E = "scroll_down"
+C-u = "page_up"
+C-e = "page_down"
+
+A-n = ":buffer-previous"
+A-i = ":buffer-next"

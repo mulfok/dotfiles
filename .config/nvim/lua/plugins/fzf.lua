@@ -7,6 +7,10 @@ fzf.setup {
 			border = "border-top",
 		},
 	},
+	defaults = {
+		git_icons = false,
+		file_icons = false,
+	},
 }
 
 vim.keymap.set("n", "<leader>ff", fzf.files,     { desc = "Search files" })
