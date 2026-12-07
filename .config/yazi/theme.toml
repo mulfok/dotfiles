@@ -1,0 +1,35 @@
+[status]
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+[tabs]
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[indicator]
+parent =  { reversed = true }
+current = { reversed = true }
+preview = { underline = true }
+# padding = { open = "", close = "" }
+padding = { open = "", close = "" }
+
+[cmp]
+# icon_file    = ""
+# icon_folder  = ""
+# icon_command = ""
+icon_file    = ""
+icon_folder  = "/"
+icon_command = "$"
+
+[icon]
+globs = []
+dirs  = []
+files = []
+exts  = []
+conds = [
+    { if = "hovered", text = ">", fg = "#ffffff" },
+    # { if = "dir & hovered", text = ">", fg = "#03a9f4" },
+	{ if = "dir", text = "/", fg = "#03a9f4" },
+	# { if = "!dir & hovered", text = ">", fg = "#ffffff" },
+	# { if = "exec & hovered", text = "$", fg = "#8bc34a" },
+]

@@ -7,8 +7,6 @@
 
 This is my curated backup of dotfiles from my computer that I manage using [Stow](https://www.gnu.org/software/stow). I generally update it whenever I make some cool changes to my configs that I don't want to lose.
 
-Lorem ipsum dolor sit amet
-
 ## Screenshots
 ![helix](/.public/screenshots/helix.png)
 

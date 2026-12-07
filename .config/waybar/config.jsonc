@@ -1,0 +1,75 @@
+{
+  "layer": "top",
+  "output": [
+    "DP-2",
+    "DP-1"
+  ],
+  "spacing": 0,
+  // try to keep it 4px across the config
+  // "height": 25,
+  "modules-left": [
+    "mango/workspaces",
+    "mango/keymode",
+    "mango/window"
+  ],
+  "modules-right": [ /* "tray", */
+    // "tray",
+    "group/extras",
+    "pulseaudio",
+    "clock"
+  ],
+  /*
+		MODULES
+		*/
+  "mango/window": {
+    "max-length": 50
+  },
+  "mango/workspaces": {
+    "hide-empty": true,
+    "on-click": "activate"
+  },
+  "mango/keymode": {
+    "format": "{mode}", // │
+    "format-default": "DEF"
+  },
+  "tray": {
+    "spacing": 10
+  },
+  "group/extras": {
+    "orientation": "horizontal",
+    "drawer": {
+      "transition-duration": 0,
+      "transition-left-to-right": false,
+      "click-to-reveal": true
+    },
+    "modules": [
+      "custom/extras-indicator",
+      "tray"
+    ]
+  },
+  "custom/extras-indicator": {
+    "format": "&lt;",
+    "tooltip-format": "Tray"
+  },
+  "clock": {
+    "timezones": [
+      "",
+      "Asia/Makassar",
+      "America/Chicago",
+      "America/Los_Angeles"
+    ],
+    "tooltip-format": "<big>[{:%Y %B}]</big>\n<tt><small>{calendar}</small></tt>",
+    "format": "{:%m-%d %H:%M:%S %Z}",
+    "actions": {
+      "on-click": "tz_up",
+      "on-click-right": "tz_down"
+    },
+    "interval": 1
+  },
+  "pulseaudio": {
+    // "scroll-step": 1, // %, can be a float
+    "format": "{volume}%",
+    "format-muted": "0%",
+    "on-click": "alacritty --command='alsamixer'"
+  }
+}

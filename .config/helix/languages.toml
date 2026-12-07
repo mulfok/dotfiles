@@ -2,21 +2,12 @@
 command = "codebook-lsp"
 args = ["serve"]
 
-[language-server.harper-ls]
-command = "harper-ls"
-args = ["--stdio"]
-diagnosticSeverity = "hint"
-isolateEnglish = false
-dialect = "British"
-
-# userDictPath = ""
-# workspaceDictPath = ""
-# fileDictPath = ""
-# ignoredLintsPath = ""
-# excludePatterns = []
-
-# [[language]]
-# indent = { tab-width = 4, unit = "    "}
+# [language-server.harper-ls]
+# command = "harper-ls"
+# args = ["--stdio"]
+# diagnosticSeverity = "hint"
+# isolateEnglish = false
+# dialect = "British"
 
 [language-server.mdpls]
 command = "mdpls"
@@ -24,6 +15,7 @@ config = { markdown.preview.auto = false, markdown.preview.browser = "librewolf"
 
 [language-server.tinymist]
 command = "tinymist"
+exportPdf = "never"
 config.preview.background.enabled = true
 config.preview.background.args = [
     "--data-plane-host=127.0.0.1:0",

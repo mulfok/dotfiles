@@ -21,10 +21,10 @@ vim.pack.add({
 	{ src = "https://github.com/folke/which-key.nvim" },
 	{ src = "https://github.com/ibhagwan/fzf-lua" },
 	{ src = "https://github.com/kawre/neotab.nvim" },
+	{ src = "https://github.com/nvim-lualine/lualine.nvim" },
 	{ src = "https://github.com/obsidian-nvim/obsidian.nvim" },
 	{ src = "https://github.com/shortcuts/no-neck-pain.nvim" },
 	{ src = "https://github.com/simonmclean/triptych.nvim" },
-	{ src = "https://github.com/nvim-lualine/lualine.nvim" },
 	{ src = "https://github.com/sphamba/smear-cursor.nvim" },
 
 	{ src = "https://github.com/neovim/nvim-lspconfig" },

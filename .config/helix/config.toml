@@ -1,6 +1,4 @@
-# theme = "meliora"
-# theme = "term_base16"
-theme = "hex_poison"
+theme = "carbonfox"
 
 [editor]
 mouse = false
@@ -42,8 +40,7 @@ left = [
 	"file-absolute-path",
 ]
 
-center = [
-]
+center = []
 
 right = [
 	"file-type",
@@ -112,8 +109,21 @@ w = ":update"
 q = ":buffer-close"
 Q = ":q"
 
+z = [
+	':sh rm -f /tmp/unique-ca1ea106',
+	':insert-output yazi "%{buffer_name}" --chooser-file=/tmp/unique-ca1ea106',
+	':sh printf "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+	':open %sh{cat /tmp/unique-ca1ea106}',
+	':redraw',
+	':set mouse false',
+	':set mouse true',
+]
+
 [keys.normal.space.l]
-o = ":lsp-workspace-command 'Open Preview'"
+l = ":lsp-workspace-command"
+
+[keys.normal.space.l.t]
+p = ':lsp-workspace-command tinymist.pinMain "%sh{realpath %{buffer_name}}"'
 
 [keys.insert]
 C-backspace = "delete_word_backward"

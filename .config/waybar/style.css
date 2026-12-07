@@ -1,0 +1,71 @@
+@define-color accent rgba(68, 99, 63, 1);
+@define-color bg rgba(0, 0, 0, 0.5);
+@define-color hover #ffffff;
+
+@define-color text #f8f8f8;
+@define-color invText #f8f8f8;
+
+* {
+    font-family: Terminus, monospace;
+    font-size: 15pt;
+    border-radius: 0px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: @bg;
+    color: @text;
+    /* opacity: 1; */
+}
+
+#workspaces {
+    background-color: transparent;
+}
+
+#workspaces button {
+    background-color: @bg;
+    padding: 0 1ex;
+    color: @invText;
+}
+
+#workspaces button.active {
+    background-color: @accent;
+    color: @Text;
+
+    font-weight: bold;
+    /* color: @background; */
+}
+
+#workspaces button:hover {
+    border-color: @hover;
+}
+
+#keymode {
+    background: @bg;
+    padding: 0 1ex;
+}
+
+#window {
+    color: @invText;
+    background-color: transparent;
+    padding-left: 1ex;
+}
+
+.modules-right {
+    background-color: @accent;
+    padding: 0 1ex 0 0ex;
+}
+
+#tray,
+#pulseaudio {
+    padding-left: 2ex;
+    padding-right: 2ex;
+}
+
+#custom-extras-indicator {
+    margin-left: 1ex;
+}
+
+/* #custom-extras-indicator { */
+/* background-color: red; */
+/* } */

@@ -16,3 +16,4 @@ require("triptych").setup({
 })
 
 vim.keymap.set({ "n" }, "<leader>e", "<cmd>Triptych<cr>", { desc="Toggle explorer" })
+

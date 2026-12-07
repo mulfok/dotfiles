@@ -40,6 +40,14 @@ alias wwmodelunpack="WINEDEBUG=-all wine /home/mulfok/Apps/WW_Model_Helpers_2.4.
 alias refreshenv="zsh;exit"
 alias rng="source ranger"
 
+function y() {
+	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+	command yazi "$@" --cwd-file="$tmp"
+	IFS= read -r -d '' cwd < "$tmp"
+	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
+	command rm -f -- "$tmp"
+}
+
 alias cermin="/home/mulfok/cermin"
 alias hx="helix"
 
