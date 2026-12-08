@@ -1,4 +1,5 @@
-theme = "carbonfox"
+# theme = "carbonfox"
+theme = "base16_terminal"
 
 [editor]
 mouse = false
@@ -99,6 +100,14 @@ A-i = ":buffer-next"
 tab = "move_parent_node_end"
 S-tab = "move_parent_node_start"
 
+# all the unbinds
+p = "no_op"
+P = "no_op"
+
+h = "no_op"
+j = "no_op"
+k = "no_op"
+
 [keys.normal.b]
 t = "align_view_top"
 c = "align_view_center"
@@ -109,7 +118,8 @@ w = ":update"
 q = ":buffer-close"
 Q = ":q"
 
-z = [
+# opens yazi
+e = [
 	':sh rm -f /tmp/unique-ca1ea106',
 	':insert-output yazi "%{buffer_name}" --chooser-file=/tmp/unique-ca1ea106',
 	':sh printf "\x1b[?1049h\x1b[?2004h" > /dev/tty',
@@ -118,6 +128,7 @@ z = [
 	':set mouse false',
 	':set mouse true',
 ]
+E = "no_op"
 
 [keys.normal.space.l]
 l = ":lsp-workspace-command"
@@ -168,3 +179,11 @@ C-e = "page_down"
 
 A-n = ":buffer-previous"
 A-i = ":buffer-next"
+
+# all the unbinds
+p = "no_op"
+P = "no_op"
+
+h = "no_op"
+j = "no_op"
+k = "no_op"

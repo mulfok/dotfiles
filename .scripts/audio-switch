@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Pick an output device with fuzzel and make it the default
+
+choice=$(pactl -f json list sinks \
+	| jq -r '.[] | "\(.name)\t\(.description)"' \
+	| fuzzel --dmenu --with-nth=2 --accept-nth=1 --prompt "Switch Audio Output: ")
+
+[ -z "$choice" ] && exit 0
+
+pactl set-default-sink "$choice"
+
+# Move already-playing streams to the new sink too
+pactl list short sink-inputs | cut -f1 | while read -r id; do
+	pactl move-sink-input "$id" "$choice"
+done

@@ -34,6 +34,7 @@ There's a few fonts that I swear by whilst using any application on my computer 
 
 - Inter
 - Terminus
+- Unifont
 - Victor Mono
 
 ## Keybinds

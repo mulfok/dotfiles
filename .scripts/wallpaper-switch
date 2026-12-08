@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+WALLPAPER_DIR=$HOME/wallpapers
+THUMBNAIL_DIR=$HOME/.scripts/wallpaper-thumbnails
+
+STATE_FILE=$HOME/.local/state/current-wallpaper
+
+set_wallpaper() {
+  local IMAGE=$1
+
+  hellwal -i "$WALLPAPER_DIR/$IMAGE"
+
+  makoctl reload
+
+  pkill -x swaybg || true
+  
+  swaybg -i "$WALLPAPER_DIR/$IMAGE" -m fill & disown
+
+  # create a state file of current wallpaper
+  mkdir -p "$(dirname '$STATE_FILE')"
+  printf '%s\n' "$IMAGE" > "$STATE_FILE"
+}
+
+# --restore
+if [[ ${1:-} == --restore ]]; then
+    [[ -f $STATE_FILE ]] && set_wallpaper "$(<"$STATE_FILE")"
+    exit 0
+fi
+
+# bring up the fuzzel menu
+choice=$(
+  find -H "$WALLPAPER_DIR" -type f \
+    -printf '%P\n' | sort |
+  while IFS= read -r name; do
+    printf '%s\0icon\x1f%s\n' "$name" "$WALLPAPER_DIR/$name"
+  done | fuzzel --dmenu --config ~/.config/fuzzel/wallpaper.ini --prompt "Switch wallpaper: "
+  
+) || exit 0
+ 
+[[ -n $choice ]] && set_wallpaper "$choice"
+
+exit 0
