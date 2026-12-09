@@ -1,0 +1,112 @@
+[bind.default]
+"SUPER+t" = "spawn,$terminal"
+"SUPER+e" = "spawn,$explorer"
+"SUPER+r" = "spawn,$dmenu"
+
+"SUPER+c" = "killclient,"
+"ALT+F4" = "killclient,force"
+
+"SUPER+code:56" = "toggleglobal,"
+# "ALT+Tab" = "focusstack,next"
+"SUPER+v" = "togglefloating,"
+"SUPER+SHIFT+v" = "centerwin"
+"SUPER+SHIFT+m" = "togglemaximizescreen,"
+"SUPER+f" = "togglefullscreen,"
+
+"SUPER+code:49" = "toggle_special_tag"
+"SUPER+SHIFT+code:49" = "tag_special_tag"
+
+"SUPER+w" = "spawn,~/.scripts/wallpaper-switch"
+
+"PRINT"             = "spawn,~/.scripts/screenshot/screen.sh"
+"SUPER+PRINT"       = "spawn,~/.scripts/screenshot/window.sh"
+"SUPER+SHIFT+PRINT" = "spawn,~/.scripts/screenshot/region.sh"
+
+"XF86AudioLowerVolume"="spawn,wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05- -l 0.0"
+"XF86AudioRaiseVolume"="spawn,wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05+ -l 1.0"
+
+"SUPER+j" = "dwindle_toggle_split_direction"
+
+"SUPER+b"       = "spawn,killall -SIGUSR1 waybar"
+"SUPER+SHIFT+b" = "spawn,killall -SIGUSR2 waybar"
+"SUPER+ALT+b"   = "spawn_shell,pkill -x waybar; sleep 0.1s; waybar"
+
+"SUPER+1" = "view,1"
+"SUPER+2" = "view,2"
+"SUPER+3" = "view,3"
+"SUPER+4" = "view,4"
+"SUPER+5" = "view,5"
+"SUPER+6" = "view,6"
+"SUPER+7" = "view,7"
+"SUPER+8" = "view,8"
+"SUPER+9" = "view,9"
+
+"SUPER+SHIFT+1" = "tag,1"
+"SUPER+SHIFT+2" = "tag,2"
+"SUPER+SHIFT+3" = "tag,3"
+"SUPER+SHIFT+4" = "tag,4"
+"SUPER+SHIFT+5" = "tag,5"
+"SUPER+SHIFT+6" = "tag,6"
+"SUPER+SHIFT+7" = "tag,7"
+"SUPER+SHIFT+8" = "tag,8"
+"SUPER+SHIFT+9" = "tag,9"
+
+"SUPER+TAB" = "focusmon,next"
+
+"SUPER+SHIFT+g" = "togglegaps"
+
+"SUPER+m" = "setkeymode,move"
+"SUPER+g" = "setkeymode,goto"
+
+[bind.common]
+"ALT+Tab" = "focusstack,next"
+
+[bind.goto]
+"ESCAPE" = "setkeymode,default"
+
+"1" = "view,1"
+"2" = "view,2"
+"3" = "view,3"
+"4" = "view,4"
+"5" = "view,5"
+"6" = "view,6"
+"7" = "view,7"
+"8" = "view,8"
+"9" = "view,9"
+
+"u" = "focus_window_or_workspace,up"
+"e" = "focus_window_or_workspace,down"
+"n" = "focus_window_or_workspace,left"
+"i" = "focus_window_or_workspace,right"
+
+"TAB" = "focusmon,next"
+
+[bind.move]
+"ESCAPE" = "setkeymode,default"
+
+"u" = "move_client,up"
+"e" = "move_client,down"
+"n" = "move_client,left"
+"i" = "move_client,right"
+
+"ALT+u" = "focus_window_or_workspace,up"
+"ALT+e" = "focus_window_or_workspace,down"
+"ALT+n" = "focus_window_or_workspace,left"
+"ALT+i" = "focus_window_or_workspace,right"
+
+"1" = "tag,1"
+"2" = "tag,2"
+"3" = "tag,3"
+"4" = "tag,4"
+"5" = "tag,5"
+"6" = "tag,6"
+"7" = "tag,7"
+"8" = "tag,8"
+"9" = "tag,9"
+
+"TAB" = "tagmon,next"
+
+[mousebind.default]
+"SUPER+btn_left" = "moveresize,curmove"
+"SUPER+btn_right" = "moveresize,curresize"
+

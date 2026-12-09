@@ -1,0 +1,12 @@
+[[rule.window_rule]]
+app_id = "md.obsidian.Obsidian"
+focused_opacity   = "$transparency"
+unfocused_opacity = "$transparency"
+
+[[rule.window_rule]]
+app_id = "poptracker|dolphin-emu"
+is_floating = 1
+
+[[rule.window_rule]]
+title = ".*Annelid.*"
+is_floating = 1

@@ -9,7 +9,8 @@ STATE_FILE=$HOME/.local/state/current-wallpaper
 set_wallpaper() {
   local IMAGE=$1
 
-  hellwal -i "$WALLPAPER_DIR/$IMAGE"
+  # see hellwal repo for available flags
+  hellwal --comfort-mode --neon-mode --dominant-background -i "$WALLPAPER_DIR/$IMAGE"
 
   makoctl reload
 

@@ -19,21 +19,12 @@ bind=SUPER,f,togglefullscreen,
 bind=SUPER,code:49,toggle_special_tag
 bind=SUPER+SHIFT,code:49,tag_special_tag
 
-# noctalia
-bind=SUPER+SHIFT,w,spawn,noctalia msg panel-toggle wallpaper
-# bind=SUPER+ALT,w,spawn,noctalia msg panel-toggle noctalia/mpvpaper:picker
 bind=SUPER,w,spawn,~/.scripts/wallpaper-switch
 bind=SUPER,comma,spawn,noctalia msg settings-open
 
-bind=NONE,PRINT,spawn,noctalia msg screenshot-region
-bind=SUPER,PRINT,spawn,noctalia msg screenshot-fullscreen
-# bind=SUPER+SHIFT,PRINT,spawn,noctalia msg screenshot-window
-# bind=SUPER+SHIFT,PRINT,spawn_shell,grim -g "$(slurp)" - | wl-copy && wl-paste > ~/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%M-%S).png
-bind=SUPER+SHIFT,PRINT,spawn,$HOME/.config/mango/scripts/screenshot/window.sh
-
-bind=SUPER,code:51,spawn,noctalia msg panel-toggle yuuto/calculator:panel
-bind=SUPER+SHIFT,m,spawn,noctalia msg panel-toggle prponkshe/mango-displays:panel
-bind=SUPER+SHIFT+ALT,m,spawn,noctalia msg panel-toggle prponkshe/mango-displays:advanced
+bind=NONE,PRINT,spawn,~/.scripts/screenshot/screen.sh # screen
+bind=SUPER,PRINT,spawn,~/.scripts/screenshot/window.sh # window
+bind=SUPER+SHIFT,PRINT,spawn,~/.scripts/screenshot/region.sh # region
 
 # volume knob
 bind=NONE,XF86AudioLowerVolume,spawn,wpctl set-volume @DEFAULT_AUDIO_SINK@ 0.05-

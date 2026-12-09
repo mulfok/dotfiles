@@ -30,7 +30,9 @@
   },
   "mango/keymode": {
     "format": "{mode}", // │
-    "format-default": "DEF"
+    "format-default": "NORMAL",
+    "format-move": "MOVE",
+    "format-goto": "GOTO"
   },
   "tray": {
     "spacing": 10

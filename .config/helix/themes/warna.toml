@@ -1,0 +1,39 @@
+"ui.background" = { bg = "black" }
+"ui.text"= { fg = "white" }
+"ui.text.focus" = { fg = "active", modifiers = ["bold"] }
+
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection-primary" }
+
+"comment" = { fg = "comment", modifiers = ["bold"] }
+
+"diagnostic.warn" = { underline = { style = "curl" } }
+"diagnostic.error" = { fg = "#ff0000", underline = { style = "double_line" } }
+
+"ui.cursor" = { bg = "white", fg = "black" }
+"ui.cursorline" = { bg = "white" }
+"ui.cursorline.primary" = { bg = "black" }
+"ui.cursorline.secondary" = { bg = "black" }
+"ui.cursor.match" = { fg = "white", modifiers = ["bold"], underline = { style = "double_line", color = "white" }, bg = "black"}
+"ui.cursor.primary" = { fg = "red", modifiers = ["reversed"] }
+
+[palette]
+default       = "#000000"
+black         = "#000000"
+red           = "#ff0000"
+green         = "#00ff00"
+yellow        = "#000000"
+blue          = "#0000ff"
+magenta       = "#ff00ff"
+cyan          = "#ffff00"
+gray          = "#000000"
+light-red     = "#000000"
+light-green   = "#000000"
+light-yellow  = "#000000"
+light-blue    = "#000000"
+light-magenta = "#000000"
+light-cyan    = "#000000"
+light-gray    = "#000000"
+white         = "#ffffff"
+
+comment = "#00ffff"

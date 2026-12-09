@@ -1,0 +1,8 @@
+[var]
+# applications
+terminal = "alacritty"
+explorer = "luciole"
+dmenu = "fuzzel"
+
+# appearance
+transparency = 0.9

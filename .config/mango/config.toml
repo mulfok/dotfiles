@@ -1,0 +1,55 @@
+[global]
+# Dwindle Layout Setting
+dwindle_smart_split = 0
+dwindle_drop_simple_split = 0
+dwindle_manual_split = 0
+dwindle_horizontal_split = 1
+dwindle_vertical_split = 1
+dwindle_preserve_split = 0
+
+# Misc
+no_border_when_single = 0
+axis_bind_apply_timeout = 100
+focus_on_activate = 1
+idle_inhibit_ignore_visible = 0
+idle_inhibit_when_fullscreen = 0
+sloppy_focus = 1
+warp_cursor = 1
+focus_cross_monitor = 0
+focus_direction_only_zone_overlap = 1
+focus_cross_tag = 0
+enable_floating_snap = 0
+snap_distance = 30
+float_full_to_top = 0
+cursor_size = 24
+drag_tile_to_tile = 1
+drag_tile_small = 1
+
+source = [
+    "./modules_toml/env.toml",
+    "./modules_toml/variables.toml",
+
+    "./modules_toml/animations.toml",
+    "./modules_toml/appearance.toml",
+    "./modules_toml/devices.toml",
+    "./modules_toml/keybinds.toml",
+    "./modules_toml/monitors.toml",
+    "./modules_toml/tags.toml",
+    "./modules_toml/window_rules.toml",
+]
+
+# wal theming
+source=~/.cache/hellwal/mango.conf
+
+# autostart applications
+# exec_once = ["~/.config/mango/autostart.sh"]
+
+exec_once = ["qjackctl"]
+exec_once = ["~/Apps/sni/sni"]
+exec_once = ["otd-daemon"]
+exec_once = ["easyeffects"]
+exec_once = ["mako"]
+exec_once = ["waybar"]
+exec_once = ["/usr/lib/soteria-polkit/soteria"]
+exec_once = ["~/.scripts/wallpaper-switch --restore"]
+exec_once = ["syncthingtray"]

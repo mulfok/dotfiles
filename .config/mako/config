@@ -1,3 +1,5 @@
 include=/home/mulfok/.cache/hellwal/mako
 
 font=Terminus Regular 15 @wght=400
+width=350
+height=250

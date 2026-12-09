@@ -11,7 +11,7 @@
 
 @define-color accent @color4;
 @define-color bg @background;
-@define-color bg-button @color1;
+@define-color bg-button transparent;
 @define-color hover @border;
 
 @define-color text @foreground;
@@ -53,9 +53,10 @@ window#waybar {
 }
 
 #keymode {
-    background: @bg;
+    background: @accent;
     color: @Text;
     padding: 0 1ex;
+    font-weight: bold;
 }
 
 #window {
@@ -66,7 +67,9 @@ window#waybar {
 
 .modules-right {
     background-color: @accent;
+    color: @bg;
     padding: 0 1ex 0 0ex;
+    font-weight: bold;
 }
 
 #tray,

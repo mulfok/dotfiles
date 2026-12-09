@@ -14,9 +14,6 @@ preview = { underline = true }
 padding = { open = "", close = "" }
 
 [cmp]
-# icon_file    = ""
-# icon_folder  = ""
-# icon_command = ""
 icon_file    = ""
 icon_folder  = "/"
 icon_command = "$"
@@ -28,8 +25,8 @@ files = []
 exts  = []
 conds = [
     { if = "hovered", text = ">", fg = "#ffffff" },
+	{ if = "dir", text = "/", fg = "#666666" },
     # { if = "dir & hovered", text = ">", fg = "#03a9f4" },
-	{ if = "dir", text = "/", fg = "#03a9f4" },
 	# { if = "!dir & hovered", text = ">", fg = "#ffffff" },
 	# { if = "exec & hovered", text = "$", fg = "#8bc34a" },
 ]

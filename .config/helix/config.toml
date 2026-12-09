@@ -9,7 +9,7 @@ bufferline = "multiple"
 cursorline = true
 cursorcolumn = true
 
-end-of-line-diagnostics = "hint"
+# end-of-line-diagnostics = "none"
 
 [editor.inline-diagnostics]
 cursor-line = "warning"
@@ -73,6 +73,9 @@ y = "move_next_word_end"
 L = "goto_line_start"
 Y = "goto_line_end"
 
+p = "find_till_char"
+P = "till_prev_char"
+
 a = "select_mode"
 s = "insert_mode"
 t = "append_mode"
@@ -101,12 +104,37 @@ tab = "move_parent_node_end"
 S-tab = "move_parent_node_start"
 
 # all the unbinds
-p = "no_op"
-P = "no_op"
+h = "no_op"
+j = "no_op"
+k = "no_op"
+
+A-u = "no_op"
+
+[keys.normal.C-w]
+u = "jump_view_up"
+e = "jump_view_down"
+n = "jump_view_left"
+i = "jump_view_right"
+
+U = "swap_view_up"
+E = "swap_view_down"
+N = "swap_view_left"
+I = "swap_view_right"
 
 h = "no_op"
 j = "no_op"
 k = "no_op"
+l = "no_op"
+
+H = "no_op"
+J = "no_op"
+K = "no_op"
+L = "no_op"
+
+C-h = "no_op"
+C-j = "no_op"
+C-k = "no_op"
+C-l = "no_op"
 
 [keys.normal.b]
 t = "align_view_top"
